@@ -4,10 +4,9 @@ I'm a technology enthusiast passionate about ESP32, Artificial Intelligence, and
 Here I will work on practical projects, experiments, and ideas I'm testing and building.
 
 ### 🚀 Areas of Interest
-- 🧠 Artificial Intelligence (with a focus on Deep Learning and Genetic Algorithms)
+- 🧠 Artificial Intelligence (with a focus on Machine Learning and Deep Learning)
 - 🖥️ Computer Vision
 - 📡 Internet of Things (IoT)
-- 📊 Real-time data applications
 - ⚙️ Microcontrollers and embedded devices
 
 ### 🧠 Main Skills
